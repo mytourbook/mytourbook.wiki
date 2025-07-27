@@ -1,0 +1,1 @@
+This is a collection of hints for the work which had to be done, to get MT up and running
