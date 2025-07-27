@@ -2,7 +2,7 @@ This can create the url for downloading a JRE with wget in pom.xml
 
 **Important**
 
-The _image_type_ is **jre** but the release_name must be **jdk...**
+The _image_type_ is **jre** but _release_name_ must be **jdk...**
 
 
 https://api.adoptium.net/q/swagger-ui/
